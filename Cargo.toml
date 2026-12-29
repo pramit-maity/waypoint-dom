@@ -1,0 +1,6 @@
+[workspace]
+resolver = "3"
+members = ["dom", "domparse", "dom/vendor/html5ever"]
+
+[profile.release]
+strip = true
