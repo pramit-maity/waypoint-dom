@@ -1,0 +1,6 @@
+* -text
+vendor/** linguist-vendored
+notices/** linguist-vendored
+licenses/** linguist-vendored
+dom/tests/html5lib/*.dat -text
+dom/tests/html5lib/encoding/*.dat -text

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Inside the HTML parser</title>
+  <link rel="stylesheet" href="styles/article.css">
+</head>
+<body>
+  <h1>Everyday HTML &amp; unusual cases</h1>
+  <p lang="bn">বাংলা গল্প</p>
+  <p><b>Bold <i>both</b> italic</i> plain
+  <table>Before the table<tr><th>City<th>Country<tr><td>Kolkata<td>India</table>
+  <svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7"/></svg>
+  <math><mi>x</mi><mo>+</mo><mn>1</mn></math>
+  <picture><source srcset="river.webp 1x, river@2x.webp 2x"><img src="river.jpg" alt="River"></picture>
+  <a href="page.html?q=rust&amp;lang=en">Next page</a>
+  <template id="card"><a href="inactive.html">Template link</a></template>
+  <article><template shadowrootmode="open"><b>Shadow content</b></template>Light content</article>
+  <noscript><p>Fallback content</p></noscript>
+</body>
+</html>
