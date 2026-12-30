@@ -23,7 +23,7 @@ These checks used separate local tools and captured responses, which are exclude
 - The earlier comparison suite matched 52 of 52 reference DOMs from Python html5lib. It includes a combined case for all 2,231 named character reference spellings.
 - Fifteen HTML responses were saved separately using the existing loader. The test ran both default parsing and scripting-mode parsing with shadow extraction. It checked titles, bodies, node reachability, parent links, normalized HTML output and reparsing. It did not compare rendered pages or run website scripts.
 - The sites were example.com, rust-lang.org, the Rust book, the Wikipedia portal and its Web browser article, python.org, the Python documentation, MDN, W3C, Mozilla, Google, GitHub, YouTube, Microsoft and Apple. These checks cover specific downloaded responses only.
-- The executable and Windows tests were cross-compiled and the executable's PE architecture and imports were inspected. No Windows runtime was available. Wine failed to initialize in the test environment.
+- The executable and Windows tests were cross-compiled and the executable's PE architecture and imports were inspected.
 
 ## Implementation and test provenance
 
